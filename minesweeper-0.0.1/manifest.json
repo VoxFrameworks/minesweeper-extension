@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Minesweeper",
+  "version": "1.0",
+  "description": "A simple Opera extension that provides app access in a popup.",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
